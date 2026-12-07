@@ -38,4 +38,4 @@ See [SOURCES.md](SOURCES.md).
 
 ## License
 
-CC BY 4.0 — reuse freely with credit. See [LICENSE](LICENSE).
+MIT — reuse freely; keep the copyright notice. See [LICENSE](LICENSE).
