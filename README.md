@@ -29,7 +29,7 @@
 
 ## Companion material
 
-- **SOC & SIEM Fundamentals** (sister repo): the concepts behind every answer here, plus 104 explained detection rules.
+- **SOC & SIEM Fundamentals** (sister repo): the concepts behind every answer here, plus 107 explained detection rules.
 - **@redteamrevolution**: daily SOC teaching series and Daily Threat Brief.
 
 ## Sources
