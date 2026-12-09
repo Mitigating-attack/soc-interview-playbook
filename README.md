@@ -29,7 +29,7 @@
 
 ## Companion material
 
-- **SOC & SIEM Fundamentals** (sister repo): the concepts behind every answer here, plus 107 explained detection rules.
+- **SOC & SIEM Fundamentals** (sister repo): the concepts behind every answer here, plus 137 explained detections across 10 packs and 44 platform implementations (Google SecOps, IBM QRadar, FortiSIEM and Wazuh dialects).
 - **@redteamrevolution**: daily SOC teaching series and Daily Threat Brief.
 
 ## Sources
