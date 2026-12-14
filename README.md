@@ -2,6 +2,10 @@
 
 100 SOC interview questions with model answers — and the "trap" in each one: the failure mode interviewers are actually testing for, which generic question lists never mention.
 
+> ⭐ If this helps your interview prep, star the repo so other analysts can find it.
+> 📥 Prefer offline? Download the PDF bundle from [Releases](https://github.com/Mitigating-attack/soc-interview-playbook/releases).
+> 🔗 Concepts behind every answer: [SOC & SIEM Fundamentals](https://github.com/Mitigating-attack/soc-siem-fundamentals) — 156 explained detection rules + 20 Sigma rules.
+
 ## Who this is for
 
 - SOC aspirants preparing for L1/L2 analyst interviews.
@@ -29,7 +33,7 @@
 
 ## Companion material
 
-- **SOC & SIEM Fundamentals** (sister repo): the concepts behind every answer here, plus 137 explained detections across 10 packs and 44 platform implementations (Google SecOps, IBM QRadar, FortiSIEM and Wazuh dialects).
+- **[SOC & SIEM Fundamentals](https://github.com/Mitigating-attack/soc-siem-fundamentals)** (sister repo): the concepts behind every answer here, plus 156 explained detections and 44 platform implementations (Google SecOps, IBM QRadar, FortiSIEM and Wazuh dialects).
 - **@redteamrevolution**: daily SOC teaching series and Daily Threat Brief.
 
 ## Sources
